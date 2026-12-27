@@ -1,0 +1,6 @@
+*.db
+*.db-*
+key.json
+yc-sa-key.json
+.env
+*.exe
